@@ -6,7 +6,7 @@ I am a Computer Science graduate from Ain Shams University and a Backend Develop
 
 I have experience building backend systems for international companies, including developing a production social media platform for a Saudi Arabia-based company and working remotely with U.S.-based AI companies. My work focuses on backend architecture, database design, real-time systems, and building reliable solutions from requirements to deployment.
 
-I have hands-on experience with PostgreSQL, MySQL, MongoDB, Redis, Prisma ORM, Supabase, Socket.IO, and REST API development. I have designed and implemented advanced backend features such as a Reddit-style nested commenting system using tree-based data modeling, real-time notification systems, authentication flows, and optimized database structures => [Check it here](https://github.com/alimagdye/maza3eat-arab).
+I have hands-on experience with PostgreSQL, MySQL, MongoDB, Redis, Prisma ORM, Supabase, Socket.IO, and REST API development. I have designed and implemented advanced backend features such as a Reddit-style nested commenting system using tree-based data modeling, real-time notification systems, authentication flows, and optimized database structures.
 
 One of my key projects is a Ticketmaster-style event ticketing platform, where I designed a real-time seat reservation system using Redis locks and Socket.IO to handle concurrent bookings and prevent race conditions => [Check it here](https://github.com/alimagdye/Event-ticketing).
 
